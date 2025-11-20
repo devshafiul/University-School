@@ -1,0 +1,1283 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Acadrova - Template Kit for University and School Education",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Faculty Detail",
+            "screenshot": "screenshots\/faculty-detail.jpg",
+            "source": "templates\/faculty-detail.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/faculty-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Faculty",
+            "screenshot": "screenshots\/faculty.jpg",
+            "source": "templates\/faculty.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/faculty\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Academic Detail",
+            "screenshot": "screenshots\/academic-detail.jpg",
+            "source": "templates\/academic-detail.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/academic-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Academics",
+            "screenshot": "screenshots\/academics.jpg",
+            "source": "templates\/academics.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/academics\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Teachers",
+            "screenshot": "screenshots\/teachers.jpg",
+            "source": "templates\/teachers.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/teachers\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "How to Apply",
+            "screenshot": "screenshots\/how-to-apply.jpg",
+            "source": "templates\/how-to-apply.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/how-to-apply\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Homepage",
+            "screenshot": "screenshots\/homepage.jpg",
+            "source": "templates\/homepage.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/template-kit\/homepage\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Error 404",
+            "screenshot": "screenshots\/error-404.jpg",
+            "source": "templates\/error-404.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/?elementor_library=error-404",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/?elementor_library=single-post",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/?elementor_library=blog",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/?elementor_library=footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/webkit.moxcreative.com\/acadrova\/?elementor_library=header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.8.8",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Envato Elements",
+            "version": "2.0.12",
+            "file": "envato-elements\/envato-elements.php",
+            "author": "Envato"
+        },
+        {
+            "name": "Skyboot Custom Icons for Elementor - Elementor Icons library",
+            "version": "1.0.6",
+            "file": "skyboot-custom-icons-for-elementor\/skyboot-custom-icons-for-elementor.php",
+            "author": "Skybootstrap"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.12.0",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "student-girl-asking-to-professor-in-college-corridor.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/student-girl-asking-to-professor-in-college-corridor-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 136084,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3UAFBDX"
+        },
+        {
+            "filename": "portrait-of-smiling-male-college-student-in-busy-communal-campus-building.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/portrait-of-smiling-male-college-student-in-busy-communal-campus-building-800x493.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 103020,
+            "dimensions": [
+                1280,
+                788
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6C6QMCN"
+        },
+        {
+            "filename": "Asset-1-a.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Asset-1-a-800x436.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/faculty-detail.json",
+                    "name": "Faculty Detail"
+                },
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 78489,
+            "dimensions": [
+                1983,
+                1080
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/illustration-university-graduates_2944808.htm#query=bachelors%20siluette&position=2&from_view=search&track=ais"
+        },
+        {
+            "filename": "Map-1.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Map-1-800x454.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/faculty-detail.json",
+                    "name": "Faculty Detail"
+                },
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 81242,
+            "dimensions": [
+                963,
+                547
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/business-dotted-world-map-C3EU3G7"
+        },
+        {
+            "filename": "Team-4.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 80873,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-male-university-or-college-tutor-outdo-KKTUJHD"
+        },
+        {
+            "filename": "Team-8.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 80040,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-female-university-or-college-tutor-out-XR9SCQP"
+        },
+        {
+            "filename": "Team-7.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 86635,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/teacher-teaching-at-university-JHJJPBF"
+        },
+        {
+            "filename": "young-asian-woman-college-student-with-friends-at-outdoors-college-student-working-on-the-college.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/young-asian-woman-college-student-with-friends-at-outdoors-college-student-working-on-the-college-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/academic-detail.json",
+                    "name": "Academic Detail"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 138135,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-9KCSD47"
+        },
+        {
+            "filename": "diagonal-lines-2.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/diagonal-lines-2.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/academic-detail.json",
+                    "name": "Academic Detail"
+                },
+                {
+                    "source": "templates\/academics.json",
+                    "name": "Academics"
+                },
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 148,
+            "dimensions": [
+                6,
+                6
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/heropatterns.com\/"
+        },
+        {
+            "filename": "group-of-college-students-studying-in-the-school-library.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/group-of-college-students-studying-in-the-school-library-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty-detail.json",
+                    "name": "Faculty Detail"
+                },
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 154360,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DNB9DGZ"
+        },
+        {
+            "filename": "harvard-university-campus-e1686286985468.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/harvard-university-campus-e1686286985468-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty-detail.json",
+                    "name": "Faculty Detail"
+                },
+                {
+                    "source": "templates\/academic-detail.json",
+                    "name": "Academic Detail"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 174931,
+            "dimensions": [
+                1080,
+                720
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-GVXYQDD"
+        },
+        {
+            "filename": "university-or-college-students-sitting-around-table-with-tutor-collaborating-in-seminar-on-laptop.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/university-or-college-students-sitting-around-table-with-tutor-collaborating-in-seminar-on-laptop-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty-detail.json",
+                    "name": "Faculty Detail"
+                },
+                {
+                    "source": "templates\/academics.json",
+                    "name": "Academics"
+                }
+            ],
+            "filesize": 138913,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-4G4AH9L"
+        },
+        {
+            "filename": "portrait-of-happy-female-student-at-college-classroom-looking-at-camera-.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/portrait-of-happy-female-student-at-college-classroom-looking-at-camera--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty-detail.json",
+                    "name": "Faculty Detail"
+                },
+                {
+                    "source": "templates\/academics.json",
+                    "name": "Academics"
+                }
+            ],
+            "filesize": 161238,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-HH8XNTJ"
+        },
+        {
+            "filename": "communal-area-of-busy-college-campus-with-students.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/communal-area-of-busy-college-campus-with-students-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                }
+            ],
+            "filesize": 147501,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P6ZNCB2"
+        },
+        {
+            "filename": "professional-health-care-researchers-working-in-medical-science-laboratory-medicine-technology.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/professional-health-care-researchers-working-in-medical-science-laboratory-medicine-technology-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 111783,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-N9ZT3V8"
+        },
+        {
+            "filename": "students-using-desktop-computers.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/students-using-desktop-computers-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 165444,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-MTQ2HHK"
+        },
+        {
+            "filename": "mature-teacher-using-laptop-while-talking-with-her-students-in-art-school.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/mature-teacher-using-laptop-while-talking-with-her-students-in-art-school-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 149571,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6Z4QJ2T"
+        },
+        {
+            "filename": "multi-ethnic-group-of-college-students-reading-from-a-book-in-a-hallway-.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/multi-ethnic-group-of-college-students-reading-from-a-book-in-a-hallway--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 147294,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-VLBPGCB"
+        },
+        {
+            "filename": "art-session-in-college.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/art-session-in-college-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faculty.json",
+                    "name": "Faculty"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 123232,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-X4EBLRP"
+        },
+        {
+            "filename": "students-using-a-3d-printer.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/students-using-a-3d-printer-800x600.jpg",
+            "templates": [
+                {
+                    "source": "templates\/academic-detail.json",
+                    "name": "Academic Detail"
+                }
+            ],
+            "filesize": 150134,
+            "dimensions": [
+                1280,
+                960
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PJKMSXD"
+        },
+        {
+            "filename": "asian-student-visiting-lecture-at-university.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/asian-student-visiting-lecture-at-university-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/academic-detail.json",
+                    "name": "Academic Detail"
+                }
+            ],
+            "filesize": 145056,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DHVV8JW"
+        },
+        {
+            "filename": "handsome-afro-student-posing-on-bookshelves-background.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/handsome-afro-student-posing-on-bookshelves-background-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/academic-detail.json",
+                    "name": "Academic Detail"
+                },
+                {
+                    "source": "templates\/academics.json",
+                    "name": "Academics"
+                }
+            ],
+            "filesize": 114279,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-AMU4KH6"
+        },
+        {
+            "filename": "happy-student-girl-with-books-posing-to-camera-in-college-hall.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/happy-student-girl-with-books-posing-to-camera-in-college-hall-800x501.jpg",
+            "templates": [
+                {
+                    "source": "templates\/academics.json",
+                    "name": "Academics"
+                }
+            ],
+            "filesize": 144061,
+            "dimensions": [
+                1280,
+                801
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-LWNYLSP"
+        },
+        {
+            "filename": "happy-student-hugging-her-father-after-receiving-diploma-on-graduation-day-at-the-university-.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/happy-student-hugging-her-father-after-receiving-diploma-on-graduation-day-at-the-university--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/academics.json",
+                    "name": "Academics"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 171448,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-E9SJFA6"
+        },
+        {
+            "filename": "students-in-the-library-e1686287012912.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/students-in-the-library-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/academics.json",
+                    "name": "Academics"
+                }
+            ],
+            "filesize": 128411,
+            "dimensions": [
+                720,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WQDZYYJ"
+        },
+        {
+            "filename": "teacher-with-group-of-mature-adult-students-in-class-sit-around-table-and-work-in-college-library.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/teacher-with-group-of-mature-adult-students-in-class-sit-around-table-and-work-in-college-library-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                }
+            ],
+            "filesize": 150286,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-8A84H6B"
+        },
+        {
+            "filename": "portrait-asian-teacher-sitting-in-the-library-and-classroom-university-education-back-to-school.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/portrait-asian-teacher-sitting-in-the-library-and-classroom-university-education-back-to-school-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                }
+            ],
+            "filesize": 150073,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-A4QARH6"
+        },
+        {
+            "filename": "Team-1.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                }
+            ],
+            "filesize": 56979,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/the-male-teacher-used-white-chalk-to-write-on-the--LGG7L7W"
+        },
+        {
+            "filename": "Team-6.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                }
+            ],
+            "filesize": 79057,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/businesswoman-teacher-boss-freelancer-holding-lapt-GGSHZFK"
+        },
+        {
+            "filename": "Team-3.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                }
+            ],
+            "filesize": 51289,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-lecturer-holding-a-textbook-NQTYH9T"
+        },
+        {
+            "filename": "Team-5.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                }
+            ],
+            "filesize": 85385,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/happy-young-muslim-female-waving-hand-to-someone-o-QFX7LPB"
+        },
+        {
+            "filename": "Team-2.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Team-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                }
+            ],
+            "filesize": 60896,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/vertical-photo-of-arabian-businessman-teacher-lect-DZ5VDAC"
+        },
+        {
+            "filename": "students-posing-with-profession-at-graduation-ceremony.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/students-posing-with-profession-at-graduation-ceremony-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/teachers.json",
+                    "name": "Teachers"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 120966,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-8GHRYV6"
+        },
+        {
+            "filename": "happy-college-students-and-their-teacher-using-computer-in-the-classroom-.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/happy-college-students-and-their-teacher-using-computer-in-the-classroom--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/how-to-apply.json",
+                    "name": "How to Apply"
+                }
+            ],
+            "filesize": 143847,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-TB5FSN4"
+        },
+        {
+            "filename": "group-of-university-students-studying-back-to-school-e1686287042168.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/group-of-university-students-studying-back-to-school-e1686287042168-800x1067.jpg",
+            "templates": [
+                {
+                    "source": "templates\/how-to-apply.json",
+                    "name": "How to Apply"
+                }
+            ],
+            "filesize": 120162,
+            "dimensions": [
+                810,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-Z5VQCRP"
+        },
+        {
+            "filename": "happy-young-caucasian-woman-celebrating-college-graduation.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/happy-young-caucasian-woman-celebrating-college-graduation-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/how-to-apply.json",
+                    "name": "How to Apply"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 72931,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-C4LAPMX"
+        },
+        {
+            "filename": "college-student-and-her-female-classmate-studying-in-the-classroom-.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/college-student-and-her-female-classmate-studying-in-the-classroom--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 139116,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6Y34S2Q"
+        },
+        {
+            "filename": "Brand-1.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Brand-1.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 3942,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Brand-5.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Brand-5.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 4166,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Brand-2.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Brand-2.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 4135,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Brand-4.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Brand-4.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 3018,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Brand-3.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Brand-3.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 3431,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "dark-haired-man-walking-towards-a-university-building.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/dark-haired-man-walking-towards-a-university-building-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/error-404.json",
+                    "name": "Error 404"
+                }
+            ],
+            "filesize": 119460,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-ZP6YJJR"
+        },
+        {
+            "filename": "T8.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/T8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 100587,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/handsome-man-wearing-stylish-coat-posing-isolated-PCMYESR"
+        },
+        {
+            "filename": "group-of-university-students-studying-together.jpg",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/group-of-university-students-studying-together-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 134244,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-UYT5GSJ"
+        },
+        {
+            "filename": "Logo_Acadrova_4.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Logo_Acadrova_4.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 21123,
+            "dimensions": [
+                704,
+                160
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/colorful-university-logos-isolated-set_9462713.htm#query=logo%20University%20and%20school%20education&position=0&from_view=search&track=ais"
+        },
+        {
+            "filename": "Logo_Acadrova_3.png",
+            "thumbnail_url": "https:\/\/webkit.moxcreative.com\/acadrova\/wp-content\/uploads\/sites\/20\/2023\/06\/Logo_Acadrova_3.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 25281,
+            "dimensions": [
+                704,
+                160
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/colorful-university-logos-isolated-set_9462713.htm#query=logo%20University%20and%20school%20education&position=0&from_view=search&track=ais"
+        }
+    ]
+}
